@@ -21,6 +21,13 @@ Run the complete sample workflow without changing your saved data:
 Run the automated tests:
 
     python3 -m unittest discover -s tests -v
+## Screenshots
+
+### Demo
+![Demo](docs/screenshots/Demo.png)
+
+### 
+
 
 ## How it works
 

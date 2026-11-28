@@ -2,36 +2,11 @@
   "schema_version": 1,
   "members": [
     {
-      "member_id": "42",
-      "name": "Om",
-      "active": true
-    },
-    {
       "member_id": "101",
-      "name": "Om",
-      "active": true
-    },
-    {
-      "member_id": "102",
-      "name": "Om",
+      "name": "Om M Rane",
       "active": true
     }
   ],
-  "resources": [
-    {
-      "resource_id": "123",
-      "title": "WimpyKid",
-      "kind": "physical_book"
-    }
-  ],
-  "loans": [
-    {
-      "loan_id": "L0001",
-      "member_id": "42",
-      "resource_id": "123",
-      "issue_date": "2026-11-27",
-      "due_date": "2026-12-11",
-      "return_date": "2026-11-27"
-    }
-  ]
+  "resources": [],
+  "loans": []
 }
