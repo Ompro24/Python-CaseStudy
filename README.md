@@ -2,10 +2,6 @@
 
 A small command-line project for adding members and resources, issuing and returning loans, and viewing overdue fines. It uses Python's standard library only.
 
-## Demo screenshot
-
-![Library demo output](library-demo.png)
-
 ## Run it
 
 Use Python 3.10 or newer, open a terminal in this folder, then run:
