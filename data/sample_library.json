@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "members": [
+    {"member_id": "M001", "name": "Asha Nair", "active": true},
+    {"member_id": "M002", "name": "Dev Shah", "active": true}
+  ],
+  "resources": [
+    {"resource_id": "B001", "title": "The Pragmatic Programmer", "kind": "physical_book"},
+    {"resource_id": "D001", "title": "Python Fundamentals eBook", "kind": "digital_resource"}
+  ],
+  "loans": [
+    {
+      "loan_id": "L0001",
+      "member_id": "M001",
+      "resource_id": "B001",
+      "issue_date": "2026-11-01",
+      "due_date": "2026-11-15",
+      "return_date": null
+    },
+    {
+      "loan_id": "L0002",
+      "member_id": "M002",
+      "resource_id": "D001",
+      "issue_date": "2026-11-01",
+      "due_date": "2026-11-08",
+      "return_date": "2026-11-27"
+    }
+  ]
+}

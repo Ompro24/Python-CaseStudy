@@ -1,0 +1,46 @@
+{
+  "as_of_date": "2026-11-27",
+  "issued": [
+    {
+      "loan_id": "L0001",
+      "member_id": "M001",
+      "member_name": "Asha Nair",
+      "resource_id": "B001",
+      "resource_title": "The Pragmatic Programmer",
+      "resource_type": "physical_book",
+      "issue_date": "2026-11-01",
+      "due_date": "2026-11-15",
+      "return_date": null,
+      "fine_rupees": 24
+    }
+  ],
+  "returned": [
+    {
+      "loan_id": "L0002",
+      "member_id": "M002",
+      "member_name": "Dev Shah",
+      "resource_id": "D001",
+      "resource_title": "Python Fundamentals eBook",
+      "resource_type": "digital_resource",
+      "issue_date": "2026-11-01",
+      "due_date": "2026-11-08",
+      "return_date": "2026-11-27",
+      "fine_rupees": 19
+    }
+  ],
+  "overdue": [
+    {
+      "loan_id": "L0001",
+      "member_id": "M001",
+      "member_name": "Asha Nair",
+      "resource_id": "B001",
+      "resource_title": "The Pragmatic Programmer",
+      "resource_type": "physical_book",
+      "issue_date": "2026-11-01",
+      "due_date": "2026-11-15",
+      "return_date": null,
+      "fine_rupees": 24
+    }
+  ],
+  "total_outstanding_fine_rupees": 43
+}
