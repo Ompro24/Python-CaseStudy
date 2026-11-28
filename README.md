@@ -26,8 +26,24 @@ Run the automated tests:
 ### Demo
 ![Demo](docs/screenshots/Demo.png)
 
-### 
+### Add Members
+![Add Members](docs/screenshots/Add-Member.png)
 
+### Add Resource
+![Add Resource](docs/screenshots/Add-Resource.png)
+
+
+## Search Operation
+![Search Operation](docs/screenshots/Search.png)
+
+## Issue Operation
+![Issue Operation](docs/screenshots/Issue.png)
+
+## List Operation
+![List Operation](docs/screenshots/List.png)
+
+## Daily Report Operation
+![Daily Report Operation](docs/screenshots/DailyReport.png)
 
 ## How it works
 

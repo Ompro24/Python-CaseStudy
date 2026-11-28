@@ -7,6 +7,21 @@
       "active": true
     }
   ],
-  "resources": [],
-  "loans": []
+  "resources": [
+    {
+      "resource_id": "1021",
+      "title": "Sherlock Homes",
+      "kind": "physical_book"
+    }
+  ],
+  "loans": [
+    {
+      "loan_id": "L0001",
+      "member_id": "101",
+      "resource_id": "1021",
+      "issue_date": "2026-11-28",
+      "due_date": "2026-12-12",
+      "return_date": null
+    }
+  ]
 }
